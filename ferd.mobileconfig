@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>FullScreen</key>
+            <true/>
+        
+            <key>IsRemovable</key>
+            <true/>
+            <key>Label</key>
+            <string>FERD MENU</string> <key>PayloadDescription</key>
+            <string>ติดตั้งเมนูโปร FF</string>
+            <key>PayloadDisplayName</key>
+            <string>FERD MENU</string>
+            <key>PayloadIdentifier</key>
+            <string>com.ferdvip.menu</string>
+            <key>PayloadType</key>
+            <string>com.apple.webClip.managed</string>
+            <key>PayloadUUID</key>
+            <string>9ABCDE12-3456-7890-ABCD-EF1234567890</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>URL</key>
+            <string>data:text/html;base64,ວາງລະຫັດ_Base64_ຂອງເຈົ້າໃສ່ບ່ອນນີ້</string>
+        </dict>
+    </array>
+    <key>PayloadDisplayName</key>
+    <string>FERD MENU PROFILE</string>
+    <key>PayloadIdentifier</key>
+    <string>com.ferdvip.profile</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>12345678-1234-5678-1234-567812345678</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
